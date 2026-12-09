@@ -1,20 +1,20 @@
 {
-  "name": "py_automapper",
-  "package": "py-automapper",
-  "version": "1.0.0",
-  "title": "مكتبة py_automapper — مكتبة automapper للغة APL للغة APL",
-  "description": "مكتبة automapper للغة APL. كلمات عربية للغة APL تلف حزمة automapper.",
-  "entry": "py_automapper_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py-automapper"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py_automapper"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py_automapper"
+ "name": "py_automapper",
+ "package": "py-automapper",
+ "version": "1.0.0",
+ "title": "مكتبة py_automapper للغة APL",
+ "description": "مكتبة automapper للغة APL. كلمات عربية للغة APL تلف حزمة automapper.",
+ "entry": "py_automapper_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py-automapper"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py_automapper"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py_automapper"
 }
